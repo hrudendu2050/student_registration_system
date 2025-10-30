@@ -1,0 +1,16 @@
+
+#studentTable {
+    width: 60%;
+    border-collapse: collapse;
+    flex: row;
+}
+
+#studentTable th, #studentTable td {
+    border: 2px solid #000000;
+    padding: 10px;
+    text-align: center;
+}
+
+#studentTable th {
+    background-color: #e85911d4;
+}

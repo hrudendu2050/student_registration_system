@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link href="src/output.css" rel="stylesheet">  
+    <link href="src/style.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 w-lvw h-lvh bg-linear-to-t from-yellow-300 to-orange-200">
+    <div class="flex-col justify-center w-auto">
+        <div class="flex-row justify-center w-auto h-auto border-2 rounded-2xl p-2 m-2">
+            <h1 class="flex justify-center text-4xl font-extrabold">STUDENT REGISTRATION SYSTEM</h1>
+        </div>  
+        <div class="w-auto text-xl flex justify-center">
+            <p class="m-4">This is a simple student registration system where students can register their details,
+                such as name, ID, email, and contact number. Additionally, it provides
+                functionalities for editing and deleting records.</p>
+        </div>
+    </div>
+
+    <div class="flex justify-around mt-5">
+        <div class="flex justify-center">
+            <form id="registrationForm">
+                <input type="hidden" id="studentId"> 
+                <label for="name" class=" p-2 mt-5 text-xl ml-2">Student Name:</label>
+                <input type="text" id="name" pattern="[A-Za-z]+{''}" autocomplete="on" class="p-2 mt-2 ml-4 border-2 rounded-2xl h-16 w-4/5" required><br><br>
+        
+                <label for="idnum" class="p-2 mt-5 text-xl ml-2">Student ID:</label>
+                <input type="number" id="idnum" autocomplete="on" class="p-2 mt-2 ml-4 border-2 rounded-2xl h-16 w-4/5" required><br><br>
+        
+                <label for="mail" class="p-2 mt-5 text-xl ml-2">Email:</label>
+                <input type="email" id="mail" autocomplete="on" class="p-2 mt-2 ml-4 border-2 rounded-2xl h-16 w-4/5" required><br><br>
+        
+                <label for="contact" class="p-2 mt-5 text-xl ml-2">Contact:</label>
+                <input type="tel" minlength="10" id="contact" autocomplete="on" class="p-2 mt-2 ml-4 border-2 rounded-2xl h-16 w-4/5" required><br><br>
+        
+                <div class="flex justify-center">
+                    <button type="submit" id="submitBtn" class="justify-between border-2 rounded-2xl p-2">Register Student</button>
+                    <button type="button" id="resetBtn" style="display:none;" class="border-2 rounded-2xl p-2">Cancel Edit</button>
+                </div>
+            </form>
+        </div>
+    
+        <hr>
+        
+        <div class="flex-col mt-5">
+            <div class="flex justify-center">
+                <div class="flex justify-center w-auto h-auto border-2 rounded-2xl p-2 mt-2 mb-2">
+                    <h2 class="flex justify-center text-2xl font-extrabold">List of Students</h2>
+                </div>
+            </div>
+            <div class="flex justify-around">
+                <table id="studentTable" class="border-2" >
+                    <thead>
+                        <tr>
+                            <th class="border-2 p-4">Name</th>
+                            <th class="border-2 p-4">Student ID</th>
+                            <th class="border-2 p-4">Email</th>
+                            <th class="border-2 p-4">Contact</th>
+                            <th class="border-2 p-4">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
